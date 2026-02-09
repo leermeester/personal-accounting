@@ -1,0 +1,278 @@
+{
+  "_metadata": {
+    "last_updated": "2026-02-07T16:30:00",
+    "version": 1
+  },
+  "overrides": {
+    "trader_joes": {
+      "category": "Food",
+      "subcategory": "Groceries",
+      "raw_examples": ["TRADER JOE S #019"],
+      "last_updated": "2026-02-07"
+    },
+    "99_ranch": {
+      "category": "Food",
+      "subcategory": "Groceries",
+      "raw_examples": ["99 RANCH #1781", "99 RANCH #1769", "99 RANCH #1771"],
+      "last_updated": "2026-02-07"
+    },
+    "caffe_capriccio": {
+      "category": "Food",
+      "subcategory": "Coffee",
+      "raw_examples": ["CAFFE CAPRICCIO"],
+      "last_updated": "2026-02-07"
+    },
+    "waymo": {
+      "category": "Transportation",
+      "subcategory": "Lyft/Waymo",
+      "raw_examples": ["WAYMO"],
+      "last_updated": "2026-02-07"
+    },
+    "lyft": {
+      "category": "Transportation",
+      "subcategory": "Lyft/Waymo",
+      "raw_examples": ["LYFT   *TEMP AUTH HOLD", "LYFT   *CASH 01-01"],
+      "last_updated": "2026-02-07"
+    },
+    "lyft_baywheels": {
+      "category": "Transportation",
+      "subcategory": "Bike",
+      "raw_examples": ["LYFT   *BAYWHEELS BIKE"],
+      "last_updated": "2026-02-07"
+    },
+    "apple": {
+      "category": "Monthly Fixed",
+      "subcategory": "Apple",
+      "raw_examples": ["APPLE.COM/BILL"],
+      "last_updated": "2026-02-07"
+    },
+    "clipper": {
+      "category": "Transportation",
+      "subcategory": "Clipper",
+      "raw_examples": ["CLIPPER SYSTEMS MOBILE"],
+      "last_updated": "2026-02-07"
+    },
+    "amazon": {
+      "category": "Fun",
+      "subcategory": "Shopping",
+      "raw_examples": ["AMAZON MKTPLACE PMTS", "Amazon.com", "AMAZON PRIME PMTS", "Prime Video Channels"],
+      "last_updated": "2026-02-07"
+    },
+    "lemonade_insurance": {
+      "category": "Monthly Fixed",
+      "subcategory": "Insurance",
+      "raw_examples": ["LEMONADE INSURANCE"],
+      "last_updated": "2026-02-07"
+    },
+    "dadson_laundry": {
+      "category": "Monthly Fixed",
+      "subcategory": "Laundry",
+      "raw_examples": ["DADSON LAUNDRY ULTRA"],
+      "last_updated": "2026-02-07"
+    },
+    "pge": {
+      "category": "Monthly Fixed",
+      "subcategory": "PGE",
+      "raw_examples": ["PG&E/EZ-PAY"],
+      "last_updated": "2026-02-07"
+    },
+    "f45_training": {
+      "category": "Monthly Fixed",
+      "subcategory": "Gym_DJ",
+      "raw_examples": ["F45 TRAINING NORTH BEA"],
+      "last_updated": "2026-02-07"
+    },
+    "glow_yoga": {
+      "category": "Monthly Fixed",
+      "subcategory": "Gym_Laura",
+      "raw_examples": ["GLOW YOGA AND WELLNESS"],
+      "last_updated": "2026-02-07"
+    },
+    "tesla": {
+      "category": "Transportation",
+      "subcategory": "Lyft/Waymo",
+      "raw_examples": ["TESLA"],
+      "last_updated": "2026-02-07"
+    },
+    "cafe_francisco": {
+      "category": "Food",
+      "subcategory": "Coffee",
+      "raw_examples": ["SQ *CAFE FRANCISCO"],
+      "last_updated": "2026-02-07"
+    },
+    "visible": {
+      "category": "Monthly Fixed",
+      "subcategory": "Phone bill_DJ",
+      "raw_examples": ["VISIBLE"],
+      "last_updated": "2026-02-07",
+      "account_specific": {
+        "laura-uob": {
+          "category": "Monthly Fixed",
+          "subcategory": "Phone bill_Laura"
+        }
+      }
+    },
+    "chipotle": {
+      "category": "Food",
+      "subcategory": "Eating out",
+      "raw_examples": ["CHIPOTLE 1566"],
+      "last_updated": "2026-02-07"
+    },
+    "target": {
+      "category": "Fun",
+      "subcategory": "Shopping",
+      "raw_examples": ["TARGET T-3202"],
+      "last_updated": "2026-02-07"
+    },
+    "chevron": {
+      "category": "Transportation",
+      "subcategory": "Blueberry",
+      "raw_examples": ["CHEVRON 0305606"],
+      "last_updated": "2026-02-07"
+    },
+    "northpoint_investo": {
+      "category": "Monthly Fixed",
+      "subcategory": "Rent",
+      "raw_examples": ["YSI*NORTHPOINT INVESTO"],
+      "last_updated": "2026-02-07"
+    },
+    "xai": {
+      "category": "Business",
+      "subcategory": "Software/SaaS",
+      "raw_examples": ["XAI LLC"],
+      "last_updated": "2026-02-07"
+    },
+    "canva": {
+      "category": "Business",
+      "subcategory": "Software/SaaS",
+      "raw_examples": ["CANVA* I04772-51966647"],
+      "last_updated": "2026-02-07"
+    },
+    "warp": {
+      "category": "Business",
+      "subcategory": "Software/SaaS",
+      "raw_examples": ["WARP INC."],
+      "last_updated": "2026-02-07"
+    },
+    "openai": {
+      "category": "Business",
+      "subcategory": "Software/SaaS",
+      "raw_examples": ["OPENAI *CHATGPT SUBSCR"],
+      "last_updated": "2026-02-07"
+    },
+    "gamma": {
+      "category": "Business",
+      "subcategory": "Software/SaaS",
+      "raw_examples": ["GAMMA.APP"],
+      "last_updated": "2026-02-07"
+    },
+    "timingapp": {
+      "category": "Business",
+      "subcategory": "Software/SaaS",
+      "raw_examples": ["PADDLE.NET* TIMINGAPP3"],
+      "last_updated": "2026-02-07"
+    },
+    "inkle": {
+      "category": "Business",
+      "subcategory": "Accounting",
+      "raw_examples": ["INKLE.IO"],
+      "last_updated": "2026-02-07"
+    },
+    "nextplay": {
+      "category": "Business",
+      "subcategory": "Professional Services",
+      "raw_examples": ["NEXT PLAY"],
+      "last_updated": "2026-02-07"
+    },
+    "walgreens": {
+      "category": "Fun",
+      "subcategory": "Self care",
+      "raw_examples": ["WALGREENS STORE"],
+      "last_updated": "2026-02-07"
+    },
+    "hq_fuels": {
+      "category": "Transportation",
+      "subcategory": "Blueberry",
+      "raw_examples": ["HQ FUELS"],
+      "last_updated": "2026-02-07"
+    },
+    "parkmobile": {
+      "category": "Transportation",
+      "subcategory": "Blueberry",
+      "raw_examples": ["OAKLAND PARKMOBILE PAY"],
+      "last_updated": "2026-02-07"
+    },
+    "freddies_sandwiches": {
+      "category": "Food",
+      "subcategory": "Eating out",
+      "raw_examples": ["SQ *FREDDIE'S SANDWICH"],
+      "last_updated": "2026-02-07"
+    },
+    "starbucks": {
+      "category": "Food",
+      "subcategory": "Coffee",
+      "raw_examples": ["STARBUCKS - IPANEMA", "STARBUCKS 78106", "STARBUCKS I"],
+      "last_updated": "2026-02-07"
+    },
+    "doordash": {
+      "category": "Food",
+      "subcategory": "Eating out",
+      "raw_examples": ["DD *DOORDASH KROK-4355"],
+      "last_updated": "2026-02-07"
+    },
+    "andytown_coffee": {
+      "category": "Food",
+      "subcategory": "Coffee",
+      "raw_examples": ["SQ *ANDYTOWN COFFEE RO"],
+      "last_updated": "2026-02-07"
+    },
+    "el_favorito": {
+      "category": "Food",
+      "subcategory": "Eating out",
+      "raw_examples": ["EL FAVORITO 9"],
+      "last_updated": "2026-02-07"
+    },
+    "tacos_el_gordo": {
+      "category": "Food",
+      "subcategory": "Eating out",
+      "raw_examples": ["TACOS EL GORDO - SOUTH"],
+      "last_updated": "2026-02-07"
+    },
+    "burger_king": {
+      "category": "Food",
+      "subcategory": "Eating out",
+      "raw_examples": ["BURGER KING T3 LAS"],
+      "last_updated": "2026-02-07"
+    },
+    "egg_slut": {
+      "category": "Food",
+      "subcategory": "Eating out",
+      "raw_examples": ["EGG SLUT"],
+      "last_updated": "2026-02-07"
+    },
+    "rio_hotel": {
+      "category": "Fun",
+      "subcategory": "Travel_Hotel",
+      "raw_examples": ["RIO HOTEL"],
+      "last_updated": "2026-02-07"
+    },
+    "sfo_manufactory": {
+      "category": "Food",
+      "subcategory": "Coffee",
+      "raw_examples": ["SFO MANUFACTORY BAR 66"],
+      "last_updated": "2026-02-07"
+    },
+    "chinalive_marketplace": {
+      "category": "Food",
+      "subcategory": "Groceries",
+      "raw_examples": ["SPO*CHINALIVEMARKETPLA"],
+      "last_updated": "2026-02-07"
+    },
+    "black_point_cafe": {
+      "category": "Food",
+      "subcategory": "Coffee",
+      "raw_examples": ["PY *SFO-A BLACK POINT"],
+      "last_updated": "2026-02-07"
+    }
+  }
+}
